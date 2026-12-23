@@ -33,7 +33,7 @@ Assets referenced from `data/index.ts` are served from `public/`: tech/project i
 - **Real-Time Communication** — protocols/libraries like WebRTC and Socket.IO
 - **Machine Learning** — libraries for building models (PyTorch, Hugging Face, OpenCV, MediaPipe)
 - **Developer Tools** — version control, build tools, API clients, design tools
-- **AI / ML** — AI products and agents that are *used*, not built (Claude, Codex, Ollama)
+- **AI Tools & Agents** — AI products and agents that are *used*, not built (Claude, Codex, Ollama)
 
 Specific pretrained models (e.g. XLM-R, mBERT) are not tech stack items; name them in the relevant project's description instead.
 
