@@ -128,6 +128,22 @@ export const workExperience = [
 export const projects = [
     {
         id: 1,
+        title: "Predictive Multitask Learning for Streaming Code-Switching",
+        description: "Built causal multitask transformer models that predict code-switching in streaming text before it happens. Using only the words seen so far, the models predict (1) whether the next token will switch languages and (2) how long the next same-language segment will last.",
+        img: "/projects/predictive-multitask-learning-for-streaming-code-switching.jpeg",
+        iconLists: [
+            "/icons/python.svg",
+            "/icons/pytorch.svg",
+            "/icons/hugging-face.svg",
+            "/icons/fastapi.svg",
+            "/icons/javascript.svg",
+            "/icons/react.svg",
+            "/icons/docker.svg",
+        ],
+        link: "https://github.com/sand050965/predictive-multitask-learning-for-streaming-code-switching",
+    },
+    {
+        id: 2,
         title: "Chatflow",
         description: "Architectured and load-tested a distributed real-time chat system.",
         img: "/projects/chatflow.jpeg",
@@ -139,12 +155,11 @@ export const projects = [
             "/icons/docker.svg",
             "/icons/aws.svg",
             "/icons/gradle.svg",
-            "/icons/github.svg",
         ],
         link: "https://github.com/sand050965/chatflow",
     },
     {
-        id: 2,
+        id: 3,
         title: "PipelineForge",
         description: "Developed a distributed CI/CD pipeline execution system.",
         img: "/projects/pipeline-forge.jpeg",
@@ -159,12 +174,11 @@ export const projects = [
             "/icons/grafana.svg",
             "/icons/gradle.svg",
             "/icons/github-actions.svg",
-            "/icons/github.svg",
         ],
         link: "https://github.com/sand050965/pipeline-forge",
     },
     {
-        id: 3,
+        id: 4,
         title: "Mini Room",
         description: "Crafted a full-stack real-time video conferencing system that supports multi-user video calls and instant messaging.",
         img: "/projects/mini-room.gif",
@@ -174,20 +188,16 @@ export const projects = [
             "/icons/socketdotio.svg",
             "/icons/webrtc.svg",
             "/icons/javascript.svg",
-            "/icons/html5.svg",
-            "/icons/css.svg",
             "/icons/mongodb.svg",
             "/icons/docker.svg",
             "/icons/aws.svg",
             "/icons/npm.svg",
-            "/icons/github-actions.svg",
             "/icons/jenkins.svg",
-            "/icons/github.svg",
         ],
         link: "https://github.com/sand050965/mini-room",
     },
     {
-        id: 4,
+        id: 5,
         title: "Hand Tracking Canvas",
         description: "Developed a desktop drawing application enabling touchless drawing via real-time hand gesture recognition.",
         img: "/projects/hand-tracking-canvas.gif",
@@ -197,18 +207,13 @@ export const projects = [
             "/icons/mediapipe.svg",
             "/icons/flask.svg",
             "/icons/javascript.svg",
-            "/icons/html5.svg",
-            "/icons/css.svg",
             "/icons/docker.svg",
             "/icons/aws.svg",
-            "/icons/github-actions.svg",
-            "/icons/jenkins.svg",
-            "/icons/github.svg",
         ],
         link: "https://github.com/sand050965/hand-tracking-canvas",
     },
     {
-        id: 5,
+        id: 6,
         title: "Taipei Day Trip",
         description: "Built an e-commerce tourism platform enabling users to discover attractions, plan itineraries, and book one-day tours in Taipei with integrated booking and payment features.",
         img: "/projects/taipei-day-trip.gif",
@@ -221,9 +226,6 @@ export const projects = [
             "/icons/mysql.svg",
             "/icons/docker.svg",
             "/icons/aws.svg",
-            "/icons/github-actions.svg",
-            "/icons/jenkins.svg",
-            "/icons/github.svg",
         ],
         link: "https://github.com/sand050965/taipei-day-trip",
     },
@@ -248,6 +250,7 @@ export const techStacks = [
         items: [
             // Backend Frameworks
             { name: "Spring Boot", img: "/icons/spring-boot.svg" },
+            { name: "FastAPI", img: "/icons/fastapi.svg" },
             { name: "Flask", img: "/icons/flask.svg" },
             { name: "Laravel", img: "/icons/laravel.svg" },
             { name: "Express.js", img: "/icons/expressdotjs.svg" },
@@ -263,7 +266,7 @@ export const techStacks = [
         ]
     },
     {
-        title: "Databases (SQL & NoSQL)",
+        title: "Databases & Messaging",
         items: [
             // Relational (SQL)
             { name: "MySQL", img: "/icons/mysql.svg" },
@@ -276,19 +279,19 @@ export const techStacks = [
 
             // In-Memory / Cache
             { name: "Redis", img: "/icons/redis.svg" },
+
+            // Messaging
+            { name: "RabbitMQ", img: "/icons/rabbitmq.svg" },
         ]
     },
     {
-        title: "Cloud & Infrastructure",
+        title: "Cloud & DevOps",
         items: [
+            // Cloud Services
             { name: "Amazon Web Services (AWS)", img: "/icons/aws.svg" },
             { name: "Cloudflare", img: "/icons/cloudflare.svg" },
             { name: "Vercel", img: "/icons/vercel.svg" },
-        ]
-    },
-    {
-        title: "Developer Tools",
-        items: [
+
             // Containerization & Orchestration
             { name: "Docker", img: "/icons/docker.svg" },
             { name: "Kubernetes", img: "/icons/kubernetes.svg" },
@@ -298,31 +301,41 @@ export const techStacks = [
             { name: "Jenkins", img: "/icons/jenkins.svg" },
             { name: "NGINX", img: "/icons/nginx.svg" },
 
-            // Monitoring & Messaging
-            { name: "RabbitMQ", img: "/icons/rabbitmq.svg" },
+            // Monitoring
             { name: "Grafana", img: "/icons/grafana.svg" },
-
-            // Version Control
+        ]
+    },
+    {
+        title: "Real-Time Communication",
+        items: [
+            { name: "WebRTC", img: "/icons/webrtc.svg" },
+            { name: "Socket.io", img: "/icons/socketdotio.svg" },
+        ]
+    },
+    {
+        title: "Machine Learning",
+        items: [
+            { name: "PyTorch", img: "/icons/pytorch.svg" },
+            { name: "Hugging Face", img: "/icons/hugging-face.svg" },
+            { name: "OpenCV", img: "/icons/opencv.svg" },
+            { name: "MediaPipe", img: "/icons/mediapipe.svg" },
+        ]
+    },
+    {
+        title: "Developer Tools",
+        items: [
             { name: "Git", img: "/icons/git.svg" },
             { name: "GitHub", img: "/icons/github.svg" },
-
-            // Build Tools (Backend)
             { name: "Gradle", img: "/icons/gradle.svg" },
             { name: "Apache Maven", img: "/icons/apache-maven.svg" },
-
-            // Build Tools (Frontend)
             { name: "npm", img: "/icons/npm.svg" },
             { name: "Vite", img: "/icons/vite.svg" },
-
-            // Developer Tools
             { name: "Postman", img: "/icons/postman.svg" },
-
-            // Design Tools
             { name: "Figma", img: "/icons/figma.svg" },
         ]
     },
     {
-        title: "AI Agents & Tools",
+        title: "AI / ML",
         items: [
             // Conversational AI
             { name: "Claude", img: "/icons/claude.svg" },
