@@ -316,9 +316,9 @@ export const techStacks = [
         title: "Machine Learning",
         items: [
             { name: "PyTorch", img: "/icons/pytorch.svg" },
-            { name: "Hugging Face", img: "/icons/hugging-face.svg" },
             { name: "OpenCV", img: "/icons/opencv.svg" },
             { name: "MediaPipe", img: "/icons/mediapipe.svg" },
+            { name: "Hugging Face", img: "/icons/hugging-face.svg" },
         ]
     },
     {
@@ -335,7 +335,7 @@ export const techStacks = [
         ]
     },
     {
-        title: "AI / ML",
+        title: "AI Tools & Agents",
         items: [
             // Conversational AI
             { name: "Claude", img: "/icons/claude.svg" },
